@@ -410,6 +410,16 @@ bun run <skill-path>/scripts/robot-cmd.ts <robot-ip> <command> [args...]
 This is the preferred interface — it handles WebSocket connection, float
 serialization, safety caps, and cleanup automatically.
 
+### Additional Standalone Scripts
+
+Beyond `robot-cmd.ts`, the `scripts/` directory has a few focused tools:
+
+| Script | Example | What it does |
+|--------|---------|-------------|
+| `drive-narrate.ts` | `bun run drive-narrate.ts <ip> 25` | Drive forward with LiDAR-aware obstacle stopping, narrating sector distances aloud via `/brain/tts` every ~4 s |
+| `hard-stop.ts` | `bun run hard-stop.ts <ip>` | Continuously flood `/cmd_vel` with zero Twist at 20 Hz to override any other publisher (Ctrl-C to release) |
+| `find-publishers.ts` | `bun run find-publishers.ts <ip> /cmd_vel` | List every node publishing to a topic — diagnose "who is moving my robot" |
+
 ## Reference Files
 
 | Task | File |

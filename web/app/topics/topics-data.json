@@ -1,0 +1,993 @@
+{
+  "total": 223,
+  "categories": [
+    {
+      "name": "Navigation & Planning",
+      "count": 80,
+      "topics": [
+        {
+          "name": "/assisted_teleop/_action/feedback",
+          "type": "nav2_msgs/action/AssistedTeleop_FeedbackMessage"
+        },
+        {
+          "name": "/assisted_teleop/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/backup/_action/feedback",
+          "type": "nav2_msgs/action/BackUp_FeedbackMessage"
+        },
+        {
+          "name": "/backup/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/bt_navigator/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/compute_path_through_poses/_action/feedback",
+          "type": "nav2_msgs/action/ComputePathThroughPoses_FeedbackMessage"
+        },
+        {
+          "name": "/compute_path_to_pose/_action/feedback",
+          "type": "nav2_msgs/action/ComputePathToPose_FeedbackMessage"
+        },
+        {
+          "name": "/controller_server/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/follow_path/_action/feedback",
+          "type": "nav2_msgs/action/FollowPath_FeedbackMessage"
+        },
+        {
+          "name": "/follow_path/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/follow_waypoints/_action/feedback",
+          "type": "nav2_msgs/action/FollowWaypoints_FeedbackMessage"
+        },
+        {
+          "name": "/internal_navigate_to_pose/_action/feedback",
+          "type": "nav2_msgs/action/NavigateToPose_FeedbackMessage"
+        },
+        {
+          "name": "/local_costmap/costmap",
+          "type": "nav_msgs/msg/OccupancyGrid"
+        },
+        {
+          "name": "/local_costmap/costmap_raw",
+          "type": "nav2_msgs/msg/Costmap"
+        },
+        {
+          "name": "/map",
+          "type": "nav_msgs/msg/OccupancyGrid"
+        },
+        {
+          "name": "/map_metadata",
+          "type": "nav_msgs/msg/MapMetaData"
+        },
+        {
+          "name": "/mapfree/assisted_teleop/_action/feedback",
+          "type": "nav2_msgs/action/AssistedTeleop_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/assisted_teleop/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/backup/_action/feedback",
+          "type": "nav2_msgs/action/BackUp_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/backup/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/compute_path_through_poses/_action/feedback",
+          "type": "nav2_msgs/action/ComputePathThroughPoses_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/compute_path_to_pose/_action/feedback",
+          "type": "nav2_msgs/action/ComputePathToPose_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/follow_path/_action/feedback",
+          "type": "nav2_msgs/action/FollowPath_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/follow_path/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/follow_waypoints/_action/feedback",
+          "type": "nav2_msgs/action/FollowWaypoints_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/global_costmap/costmap",
+          "type": "nav_msgs/msg/OccupancyGrid"
+        },
+        {
+          "name": "/mapfree/global_costmap/costmap_raw",
+          "type": "nav2_msgs/msg/Costmap"
+        },
+        {
+          "name": "/mapfree/navigate_through_poses/_action/feedback",
+          "type": "nav2_msgs/action/NavigateThroughPoses_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/navigate_to_pose/_action/feedback",
+          "type": "nav2_msgs/action/NavigateToPose_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/plan",
+          "type": "nav_msgs/msg/Path"
+        },
+        {
+          "name": "/mapfree/planner_server/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/mapfree/smooth_path/_action/feedback",
+          "type": "nav2_msgs/action/SmoothPath_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/spin/_action/feedback",
+          "type": "nav2_msgs/action/Spin_FeedbackMessage"
+        },
+        {
+          "name": "/mapfree/spin/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/unsmoothed_plan",
+          "type": "nav_msgs/msg/Path"
+        },
+        {
+          "name": "/mapping_pose",
+          "type": "nav_msgs/msg/Odometry"
+        },
+        {
+          "name": "/nav/available_maps",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/nav/current_goal_checker",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/nav/current_map",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/nav/current_mode",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/nav/current_planner",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/navigate_through_poses/_action/feedback",
+          "type": "nav2_msgs/action/NavigateThroughPoses_FeedbackMessage"
+        },
+        {
+          "name": "/navigate_to_pose/_action/feedback",
+          "type": "nav2_msgs/action/NavigateToPose_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/amcl_pose",
+          "type": "geometry_msgs/msg/PoseWithCovarianceStamped"
+        },
+        {
+          "name": "/navigation/assisted_teleop/_action/feedback",
+          "type": "nav2_msgs/action/AssistedTeleop_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/assisted_teleop/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/backup/_action/feedback",
+          "type": "nav2_msgs/action/BackUp_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/backup/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/compute_path_through_poses/_action/feedback",
+          "type": "nav2_msgs/action/ComputePathThroughPoses_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/compute_path_through_poses/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/compute_path_to_pose/_action/feedback",
+          "type": "nav2_msgs/action/ComputePathToPose_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/compute_path_to_pose/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/follow_path/_action/feedback",
+          "type": "nav2_msgs/action/FollowPath_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/follow_path/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/follow_waypoints/_action/feedback",
+          "type": "nav2_msgs/action/FollowWaypoints_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/follow_waypoints/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/global_costmap/costmap",
+          "type": "nav_msgs/msg/OccupancyGrid"
+        },
+        {
+          "name": "/navigation/global_costmap/costmap_raw",
+          "type": "nav2_msgs/msg/Costmap"
+        },
+        {
+          "name": "/navigation/global_costmap/costmap_updates",
+          "type": "map_msgs/msg/OccupancyGridUpdate"
+        },
+        {
+          "name": "/navigation/global_costmap/global_costmap/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/navigation/global_costmap/published_footprint",
+          "type": "geometry_msgs/msg/PolygonStamped"
+        },
+        {
+          "name": "/navigation/initialpose",
+          "type": "geometry_msgs/msg/PoseWithCovarianceStamped"
+        },
+        {
+          "name": "/navigation/navigate_through_poses/_action/feedback",
+          "type": "nav2_msgs/action/NavigateThroughPoses_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/navigate_through_poses/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/navigate_to_pose/_action/feedback",
+          "type": "nav2_msgs/action/NavigateToPose_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/navigate_to_pose/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/plan",
+          "type": "nav_msgs/msg/Path"
+        },
+        {
+          "name": "/navigation/planner_server/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/navigation/smooth_path/_action/feedback",
+          "type": "nav2_msgs/action/SmoothPath_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/smooth_path/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/spin/_action/feedback",
+          "type": "nav2_msgs/action/Spin_FeedbackMessage"
+        },
+        {
+          "name": "/navigation/spin/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigation/unsmoothed_plan",
+          "type": "nav_msgs/msg/Path"
+        },
+        {
+          "name": "/odom",
+          "type": "nav_msgs/msg/Odometry"
+        },
+        {
+          "name": "/smooth_path/_action/feedback",
+          "type": "nav2_msgs/action/SmoothPath_FeedbackMessage"
+        },
+        {
+          "name": "/speed_limit",
+          "type": "nav2_msgs/msg/SpeedLimit"
+        },
+        {
+          "name": "/spin/_action/feedback",
+          "type": "nav2_msgs/action/Spin_FeedbackMessage"
+        },
+        {
+          "name": "/spin/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/transformed_global_plan",
+          "type": "nav_msgs/msg/Path"
+        },
+        {
+          "name": "/velocity_smoother/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        }
+      ]
+    },
+    {
+      "name": "Cameras & Perception",
+      "count": 35,
+      "topics": [
+        {
+          "name": "/brain/recorder/replay/arm_camera/image_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/brain/recorder/replay/main_camera/left/image_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/footprint/camera_optical",
+          "type": "sensor_msgs/msg/PointCloud2"
+        },
+        {
+          "name": "/mars/main_camera/calib/enter_events",
+          "type": "std_msgs/msg/Empty"
+        },
+        {
+          "name": "/mars/main_camera/depth/image_rect_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/disparity",
+          "type": "stereo_msgs/msg/DisparityImage"
+        },
+        {
+          "name": "/mars/main_camera/disparity_unfiltered",
+          "type": "stereo_msgs/msg/DisparityImage"
+        },
+        {
+          "name": "/mars/main_camera/left/camera_info",
+          "type": "sensor_msgs/msg/CameraInfo"
+        },
+        {
+          "name": "/mars/main_camera/left/footprint_mask",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/left/image_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/left/image_raw/compressed",
+          "type": "sensor_msgs/msg/CompressedImage"
+        },
+        {
+          "name": "/mars/main_camera/left/image_rect",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/left/image_rect_color",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/left/image_rect_color/compressed",
+          "type": "sensor_msgs/msg/CompressedImage"
+        },
+        {
+          "name": "/mars/main_camera/left/image_rect_cutout",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/left/image_rect_footprint",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/points",
+          "type": "sensor_msgs/msg/PointCloud2"
+        },
+        {
+          "name": "/mars/main_camera/points_color",
+          "type": "sensor_msgs/msg/PointCloud2"
+        },
+        {
+          "name": "/mars/main_camera/remote/depth/image_rect_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/remote/disparity",
+          "type": "stereo_msgs/msg/DisparityImage"
+        },
+        {
+          "name": "/mars/main_camera/remote/disparity_unfiltered",
+          "type": "stereo_msgs/msg/DisparityImage"
+        },
+        {
+          "name": "/mars/main_camera/remote/left/image_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/remote/left/image_rect",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/remote/left/image_rect_color",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/remote/left/image_rect_color/compressed",
+          "type": "sensor_msgs/msg/CompressedImage"
+        },
+        {
+          "name": "/mars/main_camera/remote/points",
+          "type": "sensor_msgs/msg/PointCloud2"
+        },
+        {
+          "name": "/mars/main_camera/remote/points_color",
+          "type": "sensor_msgs/msg/PointCloud2"
+        },
+        {
+          "name": "/mars/main_camera/remote/right/image_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/remote/right/image_rect",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/right/camera_info",
+          "type": "sensor_msgs/msg/CameraInfo"
+        },
+        {
+          "name": "/mars/main_camera/right/image_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/main_camera/right/image_rect",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/scan",
+          "type": "sensor_msgs/msg/LaserScan"
+        },
+        {
+          "name": "/scan_fast",
+          "type": "sensor_msgs/msg/LaserScan"
+        },
+        {
+          "name": "/slam_toolbox/scan_visualization",
+          "type": "sensor_msgs/msg/LaserScan"
+        }
+      ]
+    },
+    {
+      "name": "Diagnostics & Health",
+      "count": 20,
+      "topics": [
+        {
+          "name": "/battery_state",
+          "type": "sensor_msgs/msg/BatteryState"
+        },
+        {
+          "name": "/behavior/execute/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/bond",
+          "type": "bond/msg/Status"
+        },
+        {
+          "name": "/compute_path_through_poses/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/compute_path_to_pose/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/diagnostics",
+          "type": "diagnostic_msgs/msg/DiagnosticArray"
+        },
+        {
+          "name": "/follow_waypoints/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/internal_navigate_to_pose/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/compute_path_through_poses/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/compute_path_to_pose/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/follow_waypoints/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/navigate_through_poses/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/navigate_to_pose/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mapfree/smooth_path/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/mars/main_camera/run_stereo_calibration/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/move_action/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigate_instruction/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigate_through_poses/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/navigate_to_pose/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/smooth_path/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        }
+      ]
+    },
+    {
+      "name": "Arm & Manipulation",
+      "count": 19,
+      "topics": [
+        {
+          "name": "/attached_collision_object",
+          "type": "moveit_msgs/msg/AttachedCollisionObject"
+        },
+        {
+          "name": "/collision_object",
+          "type": "moveit_msgs/msg/CollisionObject"
+        },
+        {
+          "name": "/display_planned_path",
+          "type": "moveit_msgs/msg/DisplayTrajectory"
+        },
+        {
+          "name": "/execute_trajectory/_action/feedback",
+          "type": "moveit_msgs/action/ExecuteTrajectory_FeedbackMessage"
+        },
+        {
+          "name": "/execute_trajectory/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/fk_pose",
+          "type": "geometry_msgs/msg/PoseStamped"
+        },
+        {
+          "name": "/ik_solution",
+          "type": "sensor_msgs/msg/JointState"
+        },
+        {
+          "name": "/joint_states",
+          "type": "sensor_msgs/msg/JointState"
+        },
+        {
+          "name": "/mars/arm/command_state",
+          "type": "sensor_msgs/msg/JointState"
+        },
+        {
+          "name": "/mars/arm/commands",
+          "type": "std_msgs/msg/Float64MultiArray"
+        },
+        {
+          "name": "/mars/arm/image_raw",
+          "type": "sensor_msgs/msg/Image"
+        },
+        {
+          "name": "/mars/arm/image_raw/compressed",
+          "type": "sensor_msgs/msg/CompressedImage"
+        },
+        {
+          "name": "/mars/arm/state",
+          "type": "sensor_msgs/msg/JointState"
+        },
+        {
+          "name": "/mars/arm/status",
+          "type": "maurice_msgs/msg/ArmStatus"
+        },
+        {
+          "name": "/monitored_planning_scene",
+          "type": "moveit_msgs/msg/PlanningScene"
+        },
+        {
+          "name": "/motion_plan_request",
+          "type": "moveit_msgs/msg/MotionPlanRequest"
+        },
+        {
+          "name": "/move_action/_action/feedback",
+          "type": "moveit_msgs/action/MoveGroup_FeedbackMessage"
+        },
+        {
+          "name": "/planning_scene",
+          "type": "moveit_msgs/msg/PlanningScene"
+        },
+        {
+          "name": "/planning_scene_world",
+          "type": "moveit_msgs/msg/PlanningSceneWorld"
+        }
+      ]
+    },
+    {
+      "name": "Brain & Skills",
+      "count": 13,
+      "topics": [
+        {
+          "name": "/behavior/execute/_action/feedback",
+          "type": "brain_messages/action/ExecuteBehavior_FeedbackMessage"
+        },
+        {
+          "name": "/brain/available_skills",
+          "type": "brain_messages/msg/AvailableSkills"
+        },
+        {
+          "name": "/brain/chat_in",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/brain/chat_out",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/brain/memory_positions",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/brain/recorder/replay_status",
+          "type": "brain_messages/msg/ReplayStatus"
+        },
+        {
+          "name": "/brain/recorder/status",
+          "type": "brain_messages/msg/RecorderStatus"
+        },
+        {
+          "name": "/brain/set_directive",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/brain/skill_status_update",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/brain/tts",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/execute_skill/_action/feedback",
+          "type": "brain_messages/action/ExecuteSkill_FeedbackMessage"
+        },
+        {
+          "name": "/execute_skill/_action/status",
+          "type": "action_msgs/msg/GoalStatusArray"
+        },
+        {
+          "name": "/tts/is_playing",
+          "type": "std_msgs/msg/String"
+        }
+      ]
+    },
+    {
+      "name": "Lifecycle & Parameters",
+      "count": 9,
+      "topics": [
+        {
+          "name": "/behavior_server/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/local_costmap/local_costmap/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/mapfree/global_costmap/global_costmap/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/navigation_amcl/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/navigation_grid_localizer/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/navigation_map_server/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/null_map_node/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        },
+        {
+          "name": "/parameter_events",
+          "type": "rcl_interfaces/msg/ParameterEvent"
+        },
+        {
+          "name": "/slam_toolbox/transition_event",
+          "type": "lifecycle_msgs/msg/TransitionEvent"
+        }
+      ]
+    },
+    {
+      "name": "WebRTC & Bridge",
+      "count": 7,
+      "topics": [
+        {
+          "name": "/webrtc/answer",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/webrtc/ice_in",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/webrtc/ice_out",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/webrtc/offer",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/webrtc/start",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/ws_messages",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/ws_outgoing",
+          "type": "std_msgs/msg/String"
+        }
+      ]
+    },
+    {
+      "name": "Mapping & Localization",
+      "count": 7,
+      "topics": [
+        {
+          "name": "/amcl_pose",
+          "type": "geometry_msgs/msg/PoseWithCovarianceStamped"
+        },
+        {
+          "name": "/initialpose",
+          "type": "geometry_msgs/msg/PoseWithCovarianceStamped"
+        },
+        {
+          "name": "/local_costmap/costmap_updates",
+          "type": "map_msgs/msg/OccupancyGridUpdate"
+        },
+        {
+          "name": "/mapfree/amcl_pose",
+          "type": "geometry_msgs/msg/PoseWithCovarianceStamped"
+        },
+        {
+          "name": "/mapfree/global_costmap/costmap_updates",
+          "type": "map_msgs/msg/OccupancyGridUpdate"
+        },
+        {
+          "name": "/mapfree/initialpose",
+          "type": "geometry_msgs/msg/PoseWithCovarianceStamped"
+        },
+        {
+          "name": "/pose",
+          "type": "geometry_msgs/msg/PoseWithCovarianceStamped"
+        }
+      ]
+    },
+    {
+      "name": "Visualization & Markers",
+      "count": 7,
+      "topics": [
+        {
+          "name": "/display_contacts",
+          "type": "visualization_msgs/msg/MarkerArray"
+        },
+        {
+          "name": "/footprint",
+          "type": "geometry_msgs/msg/Polygon"
+        },
+        {
+          "name": "/footprint/height",
+          "type": "std_msgs/msg/Float64"
+        },
+        {
+          "name": "/slam_toolbox/feedback",
+          "type": "visualization_msgs/msg/InteractiveMarkerFeedback"
+        },
+        {
+          "name": "/slam_toolbox/graph_visualization",
+          "type": "visualization_msgs/msg/MarkerArray"
+        },
+        {
+          "name": "/slam_toolbox/update",
+          "type": "visualization_msgs/msg/InteractiveMarkerUpdate"
+        },
+        {
+          "name": "/trajectories",
+          "type": "visualization_msgs/msg/MarkerArray"
+        }
+      ]
+    },
+    {
+      "name": "Teleop & Input",
+      "count": 5,
+      "topics": [
+        {
+          "name": "/input_manager/active_inputs",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/input_manager/custom",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/joystick",
+          "type": "geometry_msgs/msg/Vector3"
+        },
+        {
+          "name": "/leader_positions",
+          "type": "std_msgs/msg/Int32MultiArray"
+        },
+        {
+          "name": "/vln/actions",
+          "type": "std_msgs/msg/Int32MultiArray"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "count": 5,
+      "topics": [
+        {
+          "name": "/ik_solution_fk",
+          "type": "geometry_msgs/msg/PoseStamped"
+        },
+        {
+          "name": "/local_costmap/published_footprint",
+          "type": "geometry_msgs/msg/PolygonStamped"
+        },
+        {
+          "name": "/mapfree/global_costmap/published_footprint",
+          "type": "geometry_msgs/msg/PolygonStamped"
+        },
+        {
+          "name": "/mars/main_camera/run_stereo_calibration/_action/feedback",
+          "type": "maurice_msgs/action/RunStereoCalibration_FeedbackMessage"
+        },
+        {
+          "name": "/trajectory_execution_event",
+          "type": "std_msgs/msg/String"
+        }
+      ]
+    },
+    {
+      "name": "Drive & Odometry",
+      "count": 4,
+      "topics": [
+        {
+          "name": "/cmd_vel",
+          "type": "geometry_msgs/msg/Twist"
+        },
+        {
+          "name": "/cmd_vel_raw",
+          "type": "geometry_msgs/msg/Twist"
+        },
+        {
+          "name": "/cmd_vel_scaled",
+          "type": "geometry_msgs/msg/Twist"
+        },
+        {
+          "name": "/ik_delta",
+          "type": "geometry_msgs/msg/Twist"
+        }
+      ]
+    },
+    {
+      "name": "TF & Clock",
+      "count": 4,
+      "topics": [
+        {
+          "name": "/clock",
+          "type": "rosgraph_msgs/msg/Clock"
+        },
+        {
+          "name": "/rosout",
+          "type": "rcl_interfaces/msg/Log"
+        },
+        {
+          "name": "/tf",
+          "type": "tf2_msgs/msg/TFMessage"
+        },
+        {
+          "name": "/tf_static",
+          "type": "tf2_msgs/msg/TFMessage"
+        }
+      ]
+    },
+    {
+      "name": "System & Robot Info",
+      "count": 4,
+      "topics": [
+        {
+          "name": "/clicked_point",
+          "type": "geometry_msgs/msg/PointStamped"
+        },
+        {
+          "name": "/move_base_simple/goal",
+          "type": "geometry_msgs/msg/PoseStamped"
+        },
+        {
+          "name": "/robot_description",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/robot/info",
+          "type": "std_msgs/msg/String"
+        }
+      ]
+    },
+    {
+      "name": "Head",
+      "count": 2,
+      "topics": [
+        {
+          "name": "/mars/head/current_position",
+          "type": "std_msgs/msg/String"
+        },
+        {
+          "name": "/mars/head/set_position",
+          "type": "std_msgs/msg/Int32"
+        }
+      ]
+    },
+    {
+      "name": "Cloud & Training",
+      "count": 2,
+      "topics": [
+        {
+          "name": "/innate_training/job_statuses",
+          "type": "innate_cloud_msgs/msg/TrainingJobList"
+        },
+        {
+          "name": "/navigate_instruction/_action/feedback",
+          "type": "innate_cloud_msgs/action/NavigateInstruction_FeedbackMessage"
+        }
+      ]
+    }
+  ]
+}
